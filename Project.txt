@@ -1,0 +1,89 @@
+
+
+Database Search Engine:
+
+
+Databases Level   ---> Main Menu
+---------------
+1- User will be able to Create new DB
+2- User will be able to Open specific DB       ---> Table Level
+3- User will be able to Delete specific DB
+4- User will be able to List all available DBs
+5- Exit 
+
+
+Tables Level
+------------
+1- User will be able to List all Tables inside a DB               --->  Tharwat  
+2- User will be able to Create new table                          --->  Refaat
+3- User will be able to Delete specific table                     --->  Refaat
+4- User will be able to Show content of specific table            --->  Tharwat
+5- Open specific table            ---> Records Level              --->  Tharwat
+6- Disconnect        ---> Return to Databases Level               
+7- Exit
+
+
+Records Level
+-------------
+1- Insert                                         --->  Refaat
+2- Delete                                         --->  Refaat
+3- Update                                         --->  Tharwat
+4- Select                                          --->  Tharwat
+6- Disconnect     ---> Return to Tables Level
+7- Exit
+
+
+
+-->> two types (STRING, Integers) 
+-->> each table has a PK
+
+---
+
+BONUS
+- Enable User to write SQL queries 
+- GUI
+
+Notes
+- The Database will be stored as a Directory on Current Script File
+- Ask about columns datatypes in create table and check on them in both insert and update
+- Ask about primary key in create table and check for it in the insert into table
+
+
+
+
+
+
+
+for each table:
+----------------
+
+1- metadata
+
+field_name:datatype:pk:required
+field_name:datatype:pk:required
+field_name:datatype:pk:required
+
+datatype ==> string or int
+pk ==> 0 or 1
+required ==> 0 or 1
+
+
+2- data
+
+field_name:field_name:field_name
+value:value:value
+value:value:value
+value:value:value
+
+
+
+Naming Rules:
+-------------
+database ===> .db
+tables ===> .tbl
+metadata ===> .meta
+
+
+Regex:
+------
+^[a-zA-Z]+[a-zA-Z0-9_]+$
